@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chris Ivan Duco · First-Year IT Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f5f7fa;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', system-ui, sans-serif;
+      color: #1a1a2e;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      padding: 5rem 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    h1 {
+      font-size: 4.5rem;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: 4rem 0;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: #4b5563;
+      margin-top: 1rem;
+      max-width: 500px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: #e0e7ff;
+      padding: 0.25rem 1rem;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #4338ca;
+      margin-bottom: 1.5rem;
+    }
+
+    .scroll-hint {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #6b7280;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .about-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      justify-content: space-between;
+    }
+
+    .about-text {
+      flex: 2;
+    }
+
+    .about-text p {
+      margin-bottom: 1rem;
+      color: #374151;
+      font-size: 1.05rem;
+    }
+
+    .about-card {
+      flex: 1;
+      background: #f3f4f6;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+    }
+
+    .about-card ul {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .about-card li {
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+    }
+
+    /* cards grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+      margin-top: 0.5rem;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 1.5rem;
+      padding: 1.5rem;
+      border: 1px solid #eef2ff;
+      transition: all 0.2s ease;
+    }
+
+    .info-card:hover {
+      transform: translateY(-3px);
+      border-color: #c7d2fe;
+    }
+
+    .card-icon {
+      font-size: 2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .skills-container {
+      background: #f9fafb;
+      border-radius: 1.5rem;
+      padding: 2rem;
+      margin-top: 1rem;
+    }
+
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .skill-item {
+      background: white;
+      border-radius: 2rem;
+      padding: 0.5rem 1.2rem;
+      border: 1px solid #e2e8f0;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: #f9fafb;
+      border-radius: 1.5rem;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+    }
+
+    .contact-info {
+      flex: 1;
+    }
+
+    .contact-info p {
+      margin-bottom: 0.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1f2937;
+      color: white;
+      padding: 0.6rem 1.4rem;
+      border-radius: 2rem;
+      text-decoration: none;
+      font-weight: 500;
+      margin-top: 1rem;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #111827;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0 3rem;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 3rem;
+      }
+      h2 {
+        font-size: 1.6rem;
+      }
+      .container {
+        padding: 0 1.5rem;
+      }
+      section {
+        padding: 3rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-tag">✨ First-Year IT Student</div>
+      <h1>Chris<br>Ivan<br>Duco</h1>
+      <p class="hero-subtitle">Information Technology Student · building clean projects, stronger fundamentals, and one commit at a time.</p>
+      <div class="scroll-hint">
+        <span>↓</span> Scroll to explore
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section>
+    <div class="container">
+      <h2>A first-year focused on growth</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm Chris Ivan Duco — an IT student who turned curiosity into code. I'm learning how to turn ideas into simple, working projects while improving frontend design, JavaScript logic, and programming fundamentals.</p>
+          <p>My goal is to build a strong foundation during my first year so I'm ready for real-world collaboration and deeper learning.</p>
+          <p>Every project I create teaches me something new. This portfolio contains my student work, lab exercises, and personal experiments.</p>
+        </div>
+        <div class="about-card">
+          <p style="font-weight: 600;">📌 Student Snapshot</p>
+          <ul>
+            <li>🎓 First Year · IT</li>
+            <li>📍 Pangasinan, Philippines</li>
+            <li>💻 Learning: HTML, CSS, JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section (only Web Development and Discrete Math remain) -->
+  <section>
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <div class="card-icon">🌐</div>
+          <h3>Web Development</h3>
+          <p>HTML, CSS, and JavaScript fundamentals — building my first web pages from scratch.</p>
+        </div>
+        <div class="info-card">
+          <div class="card-icon">🔢</div>
+          <h3>Discrete Mathematics</h3>
+          <p>Logic, sets, and proofs — the math behind computing and problem-solving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section>
+    <div class="container">
+      <h2>Technical arsenal</h2>
+      <div class="skills-container">
+        <p style="margin-bottom: 0.5rem; font-weight: 500;">Current toolkit I'm learning and using:</p>
+        <div class="skills-grid">
+          <span class="skill-item">HTML5</span>
+          <span class="skill-item">CSS3</span>
+          <span class="skill-item">JavaScript</span>
+          <span class="skill-item">Git</span>
+          <span class="skill-item">GitHub Pages</span>
+          <span class="skill-item">VS Code</span>
+          <span class="skill-item">Responsive Design</span>
+          <span class="skill-item">DevTools</span>
+        </div>
+        <p style="margin-top: 1.5rem; font-size: 0.85rem; color: #4b5563;">⚡ Actively learning: React basics, Python, and SQL fundamentals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section>
+    <div class="container">
+      <h2>Get in touch</h2>
+      <div class="contact-box">
+        <div class="contact-info">
+          <p><strong>📧 Email</strong><br>chris.duco@itstudent.ph</p>
+          <p><strong>📞 Phone</strong><br>+63 912 345 6789</p>
+          <p><strong>💻 GitHub</strong><br>github.com/chrisivanduco</p>
+        </div>
+        <div class="contact-info">
+          <p><strong>🧑‍🎓 Availability</strong></p>
+          <p>Learning, building, and improving daily. Open to study groups, feedback, and small collaborations.</p>
+          <a href="#" class="btn">Send a message →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Chris Ivan Duco · First-Year IT Student Portfolio</p>
+      <p style="margin-top: 0.5rem;">“Building my path through code and consistency — one semester at a time.”</p>
+    </div>
+  </footer>
+</main>
+
+<script>
+  console.log("Chris Ivan Duco — first-year IT portfolio from Pangasinan");
+</script>
+</body>
+</html>
